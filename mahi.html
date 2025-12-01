@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+<style>
+    body{
+        background: linear-gradient(135deg, #ffdd00, #ffae00);
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1{
+        text-align: center;
+        margin-top: 20px;
+        color: #222;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+
+    table{
+        width: 50%;
+        margin: auto;
+        border: 5px solid #ff0000;
+        background: #f0f8ff;
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        transition: 0.3s;
+    }
+
+    table:hover{
+        transform: scale(1.02);
+        box-shadow: 0 0 35px rgba(0,0,0,0.4);
+    }
+
+    th{
+        background: black;
+        color: white;
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    td{
+        padding: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    input, select{
+        width: 90%;
+        padding: 12px;
+        border: 2px solid #aaa;
+        border-radius: 8px;
+        background: white;
+        transition: 0.3s;
+        font-size: 16px;
+    }
+
+    input:focus, select:focus{
+        border-color: #ff8c00;
+        box-shadow: 0 0 10px rgba(255,140,0,0.6);
+        outline: none;
+    }
+
+    button{
+        padding: 12px 25px;
+        font-size: 18px;
+        background: #ff4500;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    button:hover{
+        background: #ff6347;
+        transform: scale(1.1);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    .row{
+        background-color: #d4ffb2;
+        border-radius: 10px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Basic Registration Form</h1>
+
+<form action="parashu.html">
+    <table>
+
+        <tr>
+            <th colspan="2"><h2>Student Registration Form</h2></th>
+        </tr>
+
+        <tr class="row">
+            <td>Name:</td>
+            <td><input type="text" placeholder="Enter your Name" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Mother Name:</td>
+            <td><input type="text" placeholder="Enter Mother Name" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Father Name:</td>
+            <td><input type="text" placeholder="Enter Father Name" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Date of Birth:</td>
+            <td><input type="date" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Number:</td>
+            <td><input type="number" placeholder="Enter Mobile Number" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Email:</td>
+            <td><input type="email" placeholder="abcxyz@gmail.com" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Password:</td>
+            <td><input type="password" placeholder="Enter Password" minlength="6" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Address:</td>
+            <td><input type="text" placeholder="Enter Address" required></td>
+        </tr>
+
+        <tr class="row">
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="gender"> Male &nbsp;
+                <input type="radio" name="gender"> Female &nbsp;
+                <input type="radio" name="gender"> Transgender
+            </td>
+        </tr>
+
+        <tr class="row">
+            <td>Languages Known:</td>
+            <td>
+                <input type="checkbox"> Telugu 
+                <input type="checkbox"> English 
+                <input type="checkbox"> Hindi 
+                <input type="checkbox"> Kannada 
+                <input type="checkbox"> Tamil
+            </td>
+        </tr>
+
+        <tr class="row">
+            <td>Technical Skills:</td>
+            <td>
+                <select>
+                    <option>Java</option>
+                    <option>C</option>
+                    <option>C++</option>
+                    <option>Python</option>
+                    <option>PHP</option>
+                    <option>JavaScript</option>
+                    <option>SQL</option>
+                    <option>MySQL</option>
+                    <option>NoSQL</option>
+                    <option>PL/SQL</option>
+                    <option>OS</option>
+                    <option>Computer Networks</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>React</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <button type="submit">Submit</button>
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>
