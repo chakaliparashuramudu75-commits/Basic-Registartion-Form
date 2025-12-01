@@ -1,8 +1,85 @@
-<html>
-    <head>
-        <title>Dhoni:</title>
-    </head>
-    <body>
-        <h1>RegistrationForm is SuccessFully:</h1>
-    </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solar System</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000; /* space background */
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        .sun {
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, #ffcc00, #ff9900);
+            border-radius: 50%;
+            position: relative;
+            box-shadow: 0 0 50px #ffcc00;
+        }
+
+        /* Orbit container */
+        .orbit {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-origin: center center;
+            border: 1px dashed rgba(255,255,255,0.2);
+            border-radius: 50%;
+        }
+
+        /* Planets */
+        .planet {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            position: absolute;
+            top: -10px; /* half of planet size */
+            left: calc(50% - 10px); /* center horizontally */
+        }
+
+        /* Different planets */
+        .mercury { background: gray; }
+        .venus   { background: yellow; }
+        .earth   { background: blue; }
+        .mars    { background: red; }
+        .jupiter { background: orange; }
+        .saturn  { background: goldenrod; }
+        .uranus  { background: lightblue; }
+        .neptune { background: darkblue; }
+
+        /* Orbits size and animation */
+        .orbit1 { width: 120px; height: 120px; animation: rotate 4s linear infinite; }
+        .orbit2 { width: 160px; height: 160px; animation: rotate 7s linear infinite; }
+        .orbit3 { width: 200px; height: 200px; animation: rotate 10s linear infinite; }
+        .orbit4 { width: 240px; height: 240px; animation: rotate 13s linear infinite; }
+        .orbit5 { width: 300px; height: 300px; animation: rotate 20s linear infinite; }
+        .orbit6 { width: 360px; height: 360px; animation: rotate 25s linear infinite; }
+        .orbit7 { width: 420px; height: 420px; animation: rotate 30s linear infinite; }
+        .orbit8 { width: 480px; height: 480px; animation: rotate 35s linear infinite; }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="sun"></div>
+
+    <div class="orbit orbit1"><div class="planet mercury"></div></div>
+    <div class="orbit orbit2"><div class="planet venus"></div></div>
+    <div class="orbit orbit3"><div class="planet earth"></div></div>
+    <div class="orbit orbit4"><div class="planet mars"></div></div>
+    <div class="orbit orbit5"><div class="planet jupiter"></div></div>
+    <div class="orbit orbit6"><div class="planet saturn"></div></div>
+    <div class="orbit orbit7"><div class="planet uranus"></div></div>
+    <div class="orbit orbit8"><div class="planet neptune"></div></div>
+</body>
 </html>
